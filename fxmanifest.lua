@@ -13,13 +13,9 @@ files {
 }
 
 shared_scripts {
-    '@ox_lib/init.lua',
+    '@mnr_api/api.lua',
 }
 
 client_scripts {
     'client/*.lua',
-}
-
-server_scripts {
-    'server/*.lua',
 }
